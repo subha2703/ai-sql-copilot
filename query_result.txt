@@ -1,0 +1,6 @@
+Question: How much did Alice spend?
+Generated SQL: SELECT amount FROM sales WHERE name = 'Alice';
+Result:
+(200,)
+(200,)
+(200,)
